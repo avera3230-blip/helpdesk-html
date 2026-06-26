@@ -1,0 +1,359 @@
+/*====================================
+VARIABLES
+====================================*/
+
+:root{
+
+    --color-primary:#1565C0;
+    --color-secondary:#43A047;
+    --color-danger:#E53935;
+    --color-light:#F5F5F5;
+    --color-dark:#263238;
+    --color-white:#ffffff;
+
+    --radius:10px;
+
+    --shadow:0 2px 8px rgba(0,0,0,.15);
+
+}
+
+/*====================================
+GENERAL
+====================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--color-light);
+    color:var(--color-dark);
+    line-height:1.6;
+
+}
+
+header{
+
+    background:var(--color-primary);
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+nav{
+
+    background:#0D47A1;
+
+}
+
+nav ul{
+
+    display:flex;
+    justify-content:center;
+    list-style:none;
+
+}
+
+nav li{
+
+    margin:10px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    display:block;
+
+}
+
+nav a:hover{
+
+    background:white;
+    color:#0D47A1;
+    border-radius:6px;
+
+}
+
+main{
+
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+
+}
+
+section{
+
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+
+}
+
+section h2{
+
+    color:var(--color-primary);
+    margin-bottom:15px;
+
+}
+/*====================================
+BOTONES
+====================================*/
+
+.btn{
+
+    display:inline-block;
+    padding:12px 20px;
+    border:none;
+    border-radius:var(--radius);
+    cursor:pointer;
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    transition:.3s;
+    margin-top:10px;
+    margin-right:10px;
+
+}
+
+.btn-primary{
+
+    background:var(--color-primary);
+
+}
+
+.btn-secondary{
+
+    background:var(--color-secondary);
+
+}
+
+.btn-danger{
+
+    background:var(--color-danger);
+
+}
+
+.btn:hover{
+
+    opacity:.9;
+    transform:translateY(-2px);
+
+}
+
+/*====================================
+FORMULARIOS
+====================================*/
+
+form{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+input,
+select,
+textarea{
+
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:var(--radius);
+    font-size:15px;
+    width:100%;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline:none;
+    border:2px solid var(--color-primary);
+
+}
+
+/*====================================
+CARDS
+====================================*/
+
+.cards{
+
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    flex:1;
+    min-width:220px;
+    background:white;
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:var(--shadow);
+
+}
+
+.card h3{
+
+    color:var(--color-primary);
+    margin-bottom:10px;
+
+}
+
+/*====================================
+BADGES
+====================================*/
+
+.badge{
+
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+
+}
+
+.alta{
+
+    background:#E53935;
+
+}
+
+.media{
+
+    background:#FB8C00;
+
+}
+
+.baja{
+
+    background:#43A047;
+
+}
+/*====================================
+TABLAS
+====================================*/
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+
+}
+
+th{
+
+    background:var(--color-primary);
+    color:white;
+    padding:12px;
+
+}
+
+td{
+
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#f2f2f2;
+
+}
+
+/*====================================
+FOOTER
+====================================*/
+
+footer{
+
+    background:var(--color-dark);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+
+}
+
+/*====================================
+RESPONSIVE TABLET
+====================================*/
+
+@media(max-width:768px){
+
+nav ul{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.cards{
+
+    flex-direction:column;
+
+}
+
+table{
+
+    display:block;
+    overflow-x:auto;
+
+}
+
+}
+
+/*====================================
+RESPONSIVE MÓVIL
+====================================*/
+
+@media(max-width:480px){
+
+header h1{
+
+    font-size:24px;
+
+}
+
+main{
+
+    width:95%;
+
+}
+
+.btn{
+
+    width:100%;
+
+}
+
+input,
+select,
+textarea{
+
+    font-size:14px;
+
+}
+
+}
